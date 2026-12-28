@@ -1,0 +1,1171 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2026.3" RunE2="T">
+  <Nodes>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="426" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Offer SKU" selected="True" rename="Child SKU" />
+            <SelectField field="Price" selected="True" rename="MSRP" type="Double" size="8" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Offer SKU -&gt; Child SKU, Price -&gt; MSRP (text converted to Double)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+        <Position x="55" y="145" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Directory>C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Reporting\Legendary Kohls\Staging\API</Directory>
+          <FileSpec>orders.csv</FileSpec>
+          <IncludeSubDirs value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Mirakl orders export (Staging\API\orders.csv, written by the 6 AM export; was the NetSuite saved-search folder)</AnnotationText>
+          <DefaultAnnotationText>dir C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Reporting\Legendary Kohls\Staging\Sales Report\*.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="270" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>First</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>First 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="174" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="CreationTime" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>CreationTime - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicInput.DynamicInput">
+        <Position x="366" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <InputConfiguration>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="FileName" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Reporting\Legendary Kohls\Staging\API\orders.csv</File>
+              <FormatSpecificOptions>
+                <CodePage>65001</CodePage>
+                <Delimeter>,</Delimeter>
+                <IgnoreErrors>False</IgnoreErrors>
+                <FieldLen>1024</FieldLen>
+                <AllowShareWrite>False</AllowShareWrite>
+                <HeaderRow>True</HeaderRow>
+                <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+          </InputConfiguration>
+          <Mode>ReadList</Mode>
+          <ReadList_Field>FullPath</ReadList_Field>
+          <ReadList_Type>Path</ReadList_Type>
+          <ErrorBehaviour>Error</ErrorBehaviour>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Dynamic Input: reads FullPath (template = orders.csv itself). UTF-8 (BOM handled). All fields as text.</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicInput" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+        <Position x="66" y="457" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Directory>C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Legendary Master Catalog</Directory>
+          <FileSpec>*.csv</FileSpec>
+          <IncludeSubDirs value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Legendary Master Catalog</AnnotationText>
+          <DefaultAnnotationText>dir C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Legendary Master Catalog\*.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="523" y="482" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Parent] = "No"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Parent] = "No"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="295" y="458" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>First</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>First 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="198" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="CreationTime" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>CreationTime - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="451" y="484" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="FileName" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="FileName1" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_FileName" selected="False" input="Left_" />
+                <SelectField field="Right_FullPath" selected="False" input="Right_" />
+                <SelectField field="Right_Directory" selected="False" input="Right_" />
+                <SelectField field="Right_FileName" selected="False" rename="Right_FileName" input="Right_" />
+                <SelectField field="Right_ShortFileName" selected="False" input="Right_" />
+                <SelectField field="Right_CreationTime" selected="True" rename="Report Date" input="Right_" />
+                <SelectField field="Right_LastAccessTime" selected="False" input="Right_" />
+                <SelectField field="Right_LastWriteTime" selected="False" input="Right_" type="Date" size="10" />
+                <SelectField field="Right_Size" selected="False" rename="Right_Size" input="Right_" />
+                <SelectField field="Right_AttributeArchive" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeCompressed" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeEncrypted" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeHidden" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeNormal" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeOffline" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeReadonly" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeReparsePoint" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeSparseFile" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeSystem" selected="False" input="Right_" />
+                <SelectField field="Right_AttributeTemporary" selected="False" input="Right_" />
+                <SelectField field="Right_FileName1" selected="False" input="Right_" />
+                <SelectField field="Right_FileName2" selected="False" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicInput.DynamicInput">
+        <Position x="379" y="458" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <InputConfiguration>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="FileName" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Legendary Master Catalog\Template\ScorecardLEGENDARYMASTERCATALOGML.csv</File>
+              <FormatSpecificOptions>
+                <CodePage>28591</CodePage>
+                <Delimeter>,</Delimeter>
+                <IgnoreErrors>False</IgnoreErrors>
+                <FieldLen>254</FieldLen>
+                <AllowShareWrite>False</AllowShareWrite>
+                <HeaderRow>True</HeaderRow>
+                <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+          </InputConfiguration>
+          <Mode>ReadList</Mode>
+          <ReadList_Field>FullPath</ReadList_Field>
+          <ReadList_Type>Path</ReadList_Type>
+          <ErrorBehaviour>Error</ErrorBehaviour>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicInput" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+        <Position x="379" y="506" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Field>FileName</Field>
+          <ErrorHandling>Last</ErrorHandling>
+          <RootName>FileName</RootName>
+          <Delimeters value="." />
+          <NumFields value="2" />
+          <Mode value="Columns" />
+          <Flags value="0" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1698" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File />
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions UseDcm="true" MaxRecords="" Format="65">
+            <TableStyle>Quoted</TableStyle>
+            <Table>LWT_Kohls_Daily_Sales</Table>
+            <CompressionType>GZip</CompressionType>
+            <IgnoreDropTableSQLErrors>False</IgnoreDropTableSQLErrors>
+            <NumThreads>4</NumThreads>
+            <ChunkSize>64</ChunkSize>
+            <OutputOption>Overwrite</OutputOption>
+            <PostSQL />
+            <AwsConnection DcmType="ConnectionId">
+            </AwsConnection>
+            <OdbcConnection DcmType="ConnectionId" DcmTitle="Prod — Snowflake_Marketing" DcmSchemaId="database-bulk-dsn-snowflake-localstaging-named-keypair">66f8e240-7a0c-418a-95cd-1f2234dda04a</OdbcConnection>
+            <PreSQL />
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>LWT_Kohls_Daily_Sales</AnnotationText>
+          <DefaultAnnotationText>dcm:Prod — Snowflake_Marketing
+Table=LWT_Kohls_Daily_Sales</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1566" y="582" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Report Date] &lt; DateTimeToday()</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Complete days only: drop today's partial day (same intent as the original 'Report Date != today' filter)</AnnotationText>
+          <DefaultAnnotationText>[Report Date] != DateTimeToday()</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="31">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1771" y="640" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\mlyon\AppData\Local\Temp\Alteryx\Engine_31204_154bf1790e0a4eeab830e6b9cf658574_\Engine_31204_6be71eed436f4b3484792fce18148baa~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="32">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1074" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\mlyon\AppData\Local\Temp\Alteryx\Engine_31204_154bf1790e0a4eeab830e6b9cf658574_\Engine_31204_f21689c836324fca86d1cdd8918bc721~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="474" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Date created" selected="True" />
+            <SelectField field="Status" selected="True" />
+            <SelectField field="Offer SKU" selected="True" />
+            <SelectField field="Quantity" selected="True" />
+            <SelectField field="Unit price" selected="True" />
+            <SelectField field="Order number" selected="False" />
+            <SelectField field="Details" selected="False" />
+            <SelectField field="Amount" selected="False" />
+            <SelectField field="Currency" selected="False" />
+            <SelectField field="Shipping method" selected="False" />
+            <SelectField field="Customer debit date" selected="False" />
+            <SelectField field="Payment workflow" selected="False" />
+            <SelectField field="Product SKU" selected="False" />
+            <SelectField field="Seller SKU" selected="False" />
+            <SelectField field="Reason" selected="False" />
+            <SelectField field="Brand" selected="False" />
+            <SelectField field="Category code" selected="False" />
+            <SelectField field="Category label" selected="False" />
+            <SelectField field="Product item code" selected="False" />
+            <SelectField field="Offer state" selected="False" />
+            <SelectField field="Order line no." selected="False" />
+            <SelectField field="Shipping price" selected="False" />
+            <SelectField field="Shipping total amount" selected="False" />
+            <SelectField field="Order fees total amount" selected="False" />
+            <SelectField field="Total order amount excl. taxes (including shipping charges)" selected="False" />
+            <SelectField field="Total order amount incl. VAT (including shipping charges)" selected="False" />
+            <SelectField field="Commission rule name" selected="False" />
+            <SelectField field="Commission (excluding taxes)" selected="False" />
+            <SelectField field="Commission value (including taxes)" selected="False" />
+            <SelectField field="Amount transferred to seller (including taxes)" selected="False" />
+            <SelectField field="Price additional information" selected="False" />
+            <SelectField field="Excluded from seller statistics" selected="False" />
+            <SelectField field="Order with invoice" selected="False" />
+            <SelectField field="Commission tax rate" selected="False" />
+            <SelectField field="Order line with cancelations" selected="False" />
+            <SelectField field="Total canceled amount (including taxes)" selected="False" />
+            <SelectField field="Order line with refunds" selected="False" />
+            <SelectField field="Total refunded amount (including taxes)" selected="False" />
+            <SelectField field="Order line with incidents" selected="False" />
+            <SelectField field="Acceptance date" selected="False" />
+            <SelectField field="Shipping deadline" selected="False" />
+            <SelectField field="Shipping date" selected="False" />
+            <SelectField field="Received date" selected="False" />
+            <SelectField field="Earliest estimated delivery date" selected="False" />
+            <SelectField field="Latest estimated delivery date" selected="False" />
+            <SelectField field="Shipping company" selected="False" />
+            <SelectField field="Tracking number" selected="False" />
+            <SelectField field="Tracking URL" selected="False" />
+            <SelectField field="Shipping address civility" selected="False" />
+            <SelectField field="Shipping address email" selected="False" />
+            <SelectField field="Shipping address first name" selected="False" />
+            <SelectField field="Shipping address last name" selected="False" />
+            <SelectField field="Shipping address company" selected="False" />
+            <SelectField field="Shipping address street 1" selected="False" />
+            <SelectField field="Shipping address street 2" selected="False" />
+            <SelectField field="Shipping address zip" selected="False" />
+            <SelectField field="Shipping address city" selected="False" />
+            <SelectField field="Shipping address state" selected="False" />
+            <SelectField field="Shipping address country" selected="False" />
+            <SelectField field="Shipping address phone" selected="False" />
+            <SelectField field="Shipping address phone 2" selected="False" />
+            <SelectField field="Shipping address additional information" selected="False" />
+            <SelectField field="Shipping address internal additional information" selected="False" />
+            <SelectField field="Billing address civility" selected="False" />
+            <SelectField field="Billing address first name" selected="False" />
+            <SelectField field="Billing address last name" selected="False" />
+            <SelectField field="Billing address company" selected="False" />
+            <SelectField field="Billing address street 1" selected="False" />
+            <SelectField field="Billing address street 2" selected="False" />
+            <SelectField field="Billing address zip" selected="False" />
+            <SelectField field="Billing address city" selected="False" />
+            <SelectField field="Billing address state" selected="False" />
+            <SelectField field="Billing address country" selected="False" />
+            <SelectField field="Billing address phone" selected="False" />
+            <SelectField field="Billing address phone 2" selected="False" />
+            <SelectField field="Payment method" selected="False" />
+            <SelectField field="Lead time to ship" selected="False" />
+            <SelectField field="PickUp DropOff point id" selected="False" />
+            <SelectField field="Seller shipping from country" selected="False" />
+            <SelectField field="Seller shipping from warehouse code" selected="False" />
+            <SelectField field="Customer order reference" selected="False" />
+            <SelectField field="Seller order reference" selected="False" />
+            <SelectField field="Fulfillment center code" selected="False" />
+            <SelectField field="Kohls Sku" selected="False" />
+            <SelectField field="Kohl's_Cash_Applied" selected="False" />
+            <SelectField field="Product tax amount (TAX - TAX)" selected="False" />
+            <SelectField field="Shipping tax amount (TAX - TAX)" selected="False" />
+            <SelectField field="Total order taxes" selected="False" />
+            <SelectField field="Total shipping taxes" selected="False" />
+            <SelectField field="FileName" selected="False" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Keep only Date created, Status, Offer SKU, Quantity, Unit price (all other Mirakl columns, incl. customer fields, are dropped here)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="41">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="606" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="ToDate(DateTimeParse([Date created], &quot;%m/%d/%Y %I:%M:%S %p&quot;))" field="Order Date" size="10" type="Date" />
+            <FormulaField expression="Trim([Offer SKU])" field="Child SKU" size="254" type="V_String" />
+            <FormulaField expression="ToNumber([Quantity])" field="Ordered Units" size="8" type="Double" />
+            <FormulaField expression="Round(ToNumber([Unit price]) * ToNumber([Quantity]), 0.01)" field="Ordered Revenue" size="8" type="Double" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Order Date = calendar date of the Mirakl timestamp (naive US Central; NOT the NetSuite ~1:45 AM day roll). Ordered Revenue = Unit price x Quantity (merch only, = NetSuite Amount).</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="42">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="786" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>Uppercase(Trim([Status])) != "CANCELED" AND Uppercase(Trim([Status])) != "REJECTED" AND [Ordered Units] &gt; 0</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Keep real sales: drop Status Canceled (Mirakl sets Quantity 0) and Rejected, and any zero-quantity line. Refunded / Received / Closed / Awaiting shipment stay (ordered demand, like NetSuite)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="50">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+        <Position x="31" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Directory>C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Reporting\Legendary Kohls\Staging\API</Directory>
+          <FileSpec>offers.csv</FileSpec>
+          <IncludeSubDirs value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Mirakl offers export (Staging\API\offers.csv, refreshed daily; replaces LW Kohls Offers Export - 021726.xlsx)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+    </Node>
+    <Node ToolID="51">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="137" y="740" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="CreationTime" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="52">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="211" y="740" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>First</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="53">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicInput.DynamicInput">
+        <Position x="295" y="738" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <InputConfiguration>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="FileName" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Reporting\Legendary Kohls\Staging\API\offers.csv</File>
+              <FormatSpecificOptions>
+                <CodePage>65001</CodePage>
+                <Delimeter>,</Delimeter>
+                <IgnoreErrors>False</IgnoreErrors>
+                <FieldLen>1024</FieldLen>
+                <AllowShareWrite>False</AllowShareWrite>
+                <HeaderRow>True</HeaderRow>
+                <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+          </InputConfiguration>
+          <Mode>ReadList</Mode>
+          <ReadList_Field>FullPath</ReadList_Field>
+          <ReadList_Type>Path</ReadList_Type>
+          <ErrorBehaviour>Error</ErrorBehaviour>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Dynamic Input: reads FullPath (template = offers.csv itself). UTF-8 (BOM handled). All fields as text.</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicInput" />
+    </Node>
+    <Node ToolID="46">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1771" y="560" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Reporting\Legendary Kohls\LWT_Kohls_Daily_Sales_Mirakl.csv</File>
+          <Passwords />
+          <Disable>True</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>65001</CodePage>
+            <WriteBOM>False</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>LWT_Kohls_Daily_Sales_Mirakl.csv (new file for checking; same 11 columns)</AnnotationText>
+          <DefaultAnnotationText>LWT_Kohls_Daily_Sales_Mirakl.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="677" y="569" width="804" height="387" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Legendary Kohls Product Data (Mirakl orders + Master Catalog + Mirakl offers)</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Legendary Kohls Product Data (Mirakl orders + Master Catalog + Mirakl offers)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="15">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="702" y="618" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Child SKU" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Child SKU" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Order Date" selected="True" input="Left_" />
+                    <SelectField field="Left_Child SKU" selected="True" input="Left_" />
+                    <SelectField field="Left_Ordered Units" selected="True" input="Left_" type="Double" size="8" />
+                    <SelectField field="Left_Ordered Revenue" selected="True" input="Left_" type="Double" size="8" />
+                    <SelectField field="Right_Parent" selected="False" rename="Right_Parent" input="Right_" />
+                    <SelectField field="Right_Style#" selected="True" input="Right_" />
+                    <SelectField field="Right_Color Code" selected="True" input="Right_" />
+                    <SelectField field="Right_Size" selected="True" input="Right_" />
+                    <SelectField field="Right_Child SKU" selected="False" rename="Right_Child SKU" input="Right_" />
+                    <SelectField field="Right_Product Title" selected="True" input="Right_" />
+                    <SelectField field="Right_Case Pack" selected="False" rename="Right_Case Pack" input="Right_" />
+                    <SelectField field="Right_MSRP" selected="True" input="Right_" />
+                    <SelectField field="Right_Category" selected="True" input="Right_" />
+                    <SelectField field="Right_Report Date" selected="False" rename="Right_Report Date" input="Right_" />
+                    <SelectField field="Right_Website Category" selected="True" input="Right_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Mirakl line + Master Catalog child (Parent = No) on Child SKU = Offer SKU. Style#, Color Code, Size now come from the catalog (NetSuite Parent = catalog Style#)</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="45">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="786" y="690" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="GetWord([Child SKU],0)" field="Style#" size="254" type="V_String" />
+                <FormulaField expression="GetWord([Child SKU],1)" field="Color Code" size="254" type="V_String" />
+                <FormulaField expression="Trim(Substring([Child SKU], Length(GetWord([Child SKU],0)) + Length(GetWord([Child SKU],1)) + 2, Length([Child SKU])))" field="Size" size="254" type="V_String" />
+                <FormulaField expression="&quot;(SKU not in Master Catalog)&quot;" field="Product Title" size="254" type="V_String" />
+                <FormulaField expression="&quot;(Not in Master Catalog)&quot;" field="Website Category" size="254" type="V_String" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Safety net: Mirakl lines whose SKU is not in the catalog (0 today) keep their units and revenue; Style#/Color/Size are read from the SKU text. The NetSuite flow dropped such lines.</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="44">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="858" y="618" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Matched lines + catalog-unmatched safety-net lines</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="17">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="942" y="618" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Category" selected="False" />
+                <SelectField field="Website Category" selected="True" rename="Category" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="21">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1038" y="642" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Child SKU" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Child SKU" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="True" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Order Date" selected="True" input="Left_" />
+                    <SelectField field="Left_Child SKU" selected="True" input="Left_" />
+                    <SelectField field="Left_Ordered Units" selected="True" input="Left_" />
+                    <SelectField field="Left_Ordered Revenue" selected="True" input="Left_" />
+                    <SelectField field="Left_Style#" selected="True" input="Left_" />
+                    <SelectField field="Left_Color Code" selected="True" input="Left_" />
+                    <SelectField field="Left_Size" selected="True" input="Left_" />
+                    <SelectField field="Left_Product Title" selected="True" input="Left_" />
+                    <SelectField field="Left_MSRP" selected="False" input="Left_" />
+                    <SelectField field="Right_MSRP" selected="True" input="Right_" />
+                    <SelectField field="Left_Category" selected="True" input="Left_" />
+                    <SelectField field="Right_Child SKU" selected="False" rename="Right_Child SKU" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Offer price from Mirakl offers.csv where the SKU has an offer; otherwise the catalog MSRP (Left output)</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="23">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="1134" y="642" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="25">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1218" y="642" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[Style#]+&quot; &quot;+[Color Code]" field="Style+Color" size="1073741823" type="V_WString" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Style+Color = Style# + " " + Color Code</AnnotationText>
+              <DefaultAnnotationText>Style+Color = [Parent]+" "+[Color Code]</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="24">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1290" y="642" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Order Date" selected="True" rename="Report Date" />
+                <SelectField field="Style#" selected="True" />
+                <SelectField field="Style+Color" selected="True" type="V_String" size="254" />
+                <SelectField field="Color Code" selected="True" />
+                <SelectField field="Size" selected="True" />
+                <SelectField field="Child SKU" selected="True" rename="SKU" />
+                <SelectField field="Product Title" selected="True" />
+                <SelectField field="Category" selected="True" />
+                <SelectField field="Ordered Units" selected="True" />
+                <SelectField field="Ordered Revenue" selected="True" />
+                <SelectField field="MSRP" selected="True" type="Double" size="8" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Exactly the 11 columns of LWT_Kohls_Daily_Sales: Report Date, Style#, Style+Color, Color Code, Size, SKU, Product Title, Category, Ordered Units, Ordered Revenue, MSRP</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="26">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="1374" y="642" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="Report Date" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Report Date - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+    <Node ToolID="54">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1746" y="762" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\mlyon\AppData\Local\Temp\Alteryx\Engine_31204_154bf1790e0a4eeab830e6b9cf658574_\Engine_31204_94b6600ae5254707aa294e09e92c56a0~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="21" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="17" Connection="Output" />
+      <Destination ToolID="21" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="True" />
+      <Destination ToolID="15" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="42" Connection="True" />
+      <Destination ToolID="15" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="True" />
+      <Destination ToolID="32" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Join" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="12" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="12" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="True" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="True" />
+      <Destination ToolID="46" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="True" />
+      <Destination ToolID="31" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="True" />
+      <Destination ToolID="54" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="41" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="41" Connection="Output" />
+      <Destination ToolID="42" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="50" Connection="Output" />
+      <Destination ToolID="51" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="51" Connection="Output" />
+      <Destination ToolID="52" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="52" Connection="Output" />
+      <Destination ToolID="53" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="53" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="15" Connection="Join" />
+      <Destination ToolID="44" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="45" Connection="Output" />
+      <Destination ToolID="44" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Left" />
+      <Destination ToolID="45" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="44" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="21" Connection="Join" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="21" Connection="Left" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="24" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="-1" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Legendary Kohls - Mirakl</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="d29367bc-021b-44b0-be3e-101802579fa1" />
+      <Telemetry>
+        <PreviousWorkflowId value="63c42540-ee78-4bc4-829e-ff1c6a9db202" />
+        <OriginWorkflowId value="351248f2-4779-4c9a-a9bd-1fe1637a882e" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

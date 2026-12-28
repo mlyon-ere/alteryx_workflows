@@ -1,0 +1,1544 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="54" y="54" width="1057" height="233" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>MASTER CATALOG</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>MASTER CATALOG</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="30">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="643" y="175" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Style#" action="GroupBy" rename="Style#" />
+                <SummarizeField field="Product Title" action="GroupBy" rename="Product Title" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="31">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="703" y="127" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Style#" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Style#" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="True" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Internal ID" selected="True" input="Left_" />
+                    <SelectField field="Left_Sync to SFCC" selected="True" input="Left_" />
+                    <SelectField field="Left_Parent" selected="True" input="Left_" />
+                    <SelectField field="Left_Style#" selected="True" input="Left_" />
+                    <SelectField field="Left_Color Code" selected="True" input="Left_" />
+                    <SelectField field="Left_Style+Color" selected="True" input="Left_" />
+                    <SelectField field="Left_Color Name" selected="True" input="Left_" />
+                    <SelectField field="Left_Color Map" selected="True" input="Left_" />
+                    <SelectField field="Left_Size" selected="True" input="Left_" />
+                    <SelectField field="Left_Big and Tall" selected="True" input="Left_" />
+                    <SelectField field="Left_Plus size" selected="True" input="Left_" />
+                    <SelectField field="Left_Child SKU" selected="True" input="Left_" />
+                    <SelectField field="Left_NS Long SKU" selected="True" input="Left_" />
+                    <SelectField field="Left_UPC Code" selected="True" input="Left_" />
+                    <SelectField field="Left_Amazon ASIN #" selected="True" input="Left_" />
+                    <SelectField field="Left_WALMART ID" selected="True" input="Left_" />
+                    <SelectField field="Left_ERE Reference Item" selected="True" input="Left_" />
+                    <SelectField field="Left_Product Title" selected="False" input="Left_" />
+                    <SelectField field="Right_Product Title" selected="True" input="Right_" />
+                    <SelectField field="Left_Item Description" selected="True" input="Left_" />
+                    <SelectField field="Left_Purchase Description" selected="True" input="Left_" />
+                    <SelectField field="Left_Case Pack" selected="True" input="Left_" />
+                    <SelectField field="Left_Purchase Price/FOB" selected="True" input="Left_" />
+                    <SelectField field="Left_LDP" selected="True" input="Left_" />
+                    <SelectField field="Left_Average of Saved Average Cost" selected="True" input="Left_" />
+                    <SelectField field="Left_MSRP" selected="True" input="Left_" />
+                    <SelectField field="Left_DTC Site MSRP Price" selected="True" input="Left_" />
+                    <SelectField field="Left_DTC Site Sale Price" selected="True" input="Left_" />
+                    <SelectField field="Left_DTC Seasonal Sale Price" selected="True" input="Left_" />
+                    <SelectField field="Left_AMZ 1P Wholesale Price" selected="True" input="Left_" />
+                    <SelectField field="Left_AMZ 1P Dropship Price" selected="True" input="Left_" />
+                    <SelectField field="Left_MAP Price" selected="True" input="Left_" />
+                    <SelectField field="Left_Wholesale Price" selected="True" input="Left_" />
+                    <SelectField field="Left_LWT Dist On Hand Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_LWT Dist Committed Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_LWT Dist Back Ordered Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_LWT Dist Available Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_LWT Dist On Order Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_Quarantine On Hand Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_Quarantine Committed Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_Quarantine Back Ordered Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_Quarantine Available Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_Quarantine On Order" selected="True" input="Left_" />
+                    <SelectField field="Left_3PL On Hand Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_3PL Committed Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_3PL Back Ordered Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_3PL Available Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_3PL On Order Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_CD-01 On Hand Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_CD-01 Committed Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_CD-01 Back Ordered Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_CD-01 Available Inventory" selected="True" input="Left_" />
+                    <SelectField field="Left_CD-01 On Order" selected="True" input="Left_" />
+                    <SelectField field="Left_S/O Control" selected="True" input="Left_" />
+                    <SelectField field="Left_Season Launch" selected="True" input="Left_" />
+                    <SelectField field="Left_Planning Season" selected="True" input="Left_" />
+                    <SelectField field="Left_Planning Colorway Status" selected="True" input="Left_" />
+                    <SelectField field="Left_New Style" selected="True" input="Left_" />
+                    <SelectField field="Left_New Color" selected="True" input="Left_" />
+                    <SelectField field="Left_Gender" selected="True" input="Left_" />
+                    <SelectField field="Left_Age Group" selected="True" input="Left_" />
+                    <SelectField field="Left_Category" selected="True" input="Left_" />
+                    <SelectField field="Left_Primary Collection" selected="True" input="Left_" />
+                    <SelectField field="Left_Secondary Collection" selected="True" input="Left_" />
+                    <SelectField field="Left_Collections" selected="True" input="Left_" />
+                    <SelectField field="Left_Long SKU Class" selected="True" input="Left_" />
+                    <SelectField field="Left_Fabric Detail" selected="True" input="Left_" />
+                    <SelectField field="Left_Camo Type" selected="True" input="Left_" />
+                    <SelectField field="Left_DTC Dropship Item" selected="True" input="Left_" />
+                    <SelectField field="Left_Clearance?" selected="True" input="Left_" />
+                    <SelectField field="Left_Loss Leader" selected="True" input="Left_" />
+                    <SelectField field="Left_Overall Status" selected="True" input="Left_" />
+                    <SelectField field="Left_Sell on DTC" selected="True" input="Left_" />
+                    <SelectField field="Left_Sell On Amazon" selected="True" input="Left_" />
+                    <SelectField field="Left_Sell on Amazon 1P Dropship" selected="True" input="Left_" />
+                    <SelectField field="Left_Sell on Walmart" selected="True" input="Left_" />
+                    <SelectField field="Left_Sell on Kohls" selected="True" input="Left_" />
+                    <SelectField field="Left_Sell Wholesale" selected="True" input="Left_" />
+                    <SelectField field="Left_Badge" selected="True" input="Left_" />
+                    <SelectField field="Left_Country of Origin" selected="True" input="Left_" />
+                    <SelectField field="Left_Should be Sold?" selected="True" input="Left_" />
+                    <SelectField field="Left_HTS Code" selected="True" input="Left_" />
+                    <SelectField field="Left_Avatax Code" selected="True" input="Left_" />
+                    <SelectField field="Left_1P Drop Ship Do Not Send Inv" selected="True" input="Left_" />
+                    <SelectField field="Left_Item Length" selected="True" input="Left_" />
+                    <SelectField field="Left_Item Width" selected="True" input="Left_" />
+                    <SelectField field="Left_Item Height" selected="True" input="Left_" />
+                    <SelectField field="Left_Item Ship Weight" selected="True" input="Left_" />
+                    <SelectField field="Left_Weight" selected="True" input="Left_" />
+                    <SelectField field="Left_Weight Units" selected="True" input="Left_" />
+                    <SelectField field="Left_Track Landed Cost" selected="True" input="Left_" />
+                    <SelectField field="Left_Item Comments" selected="True" input="Left_" />
+                    <SelectField field="Left_Material-Google Feed" selected="True" input="Left_" />
+                    <SelectField field="Left_Pattern-Google Feed" selected="True" input="Left_" />
+                    <SelectField field="Left_Multipack-Google Feed" selected="True" input="Left_" />
+                    <SelectField field="Left_Is Bundle-Google Feed" selected="True" input="Left_" />
+                    <SelectField field="Left_Size Type-Google Feed" selected="True" input="Left_" />
+                    <SelectField field="Left_Promotion ID-Google Feed" selected="True" input="Left_" />
+                    <SelectField field="Left_Direct URL" selected="True" input="Left_" />
+                    <SelectField field="Left_Liability" selected="True" input="Left_" />
+                    <SelectField field="Left_Liability Notes" selected="True" input="Left_" />
+                    <SelectField field="Left_Inventory Buffer Override" selected="True" input="Left_" />
+                    <SelectField field="Left_Amazon 1P Safety Stock" selected="True" input="Left_" />
+                    <SelectField field="Left_3P Seller Safety Stock" selected="True" input="Left_" />
+                    <SelectField field="Left_Assurance Amount Sold" selected="True" input="Left_" />
+                    <SelectField field="Left_Assurance Free Shipping" selected="True" input="Left_" />
+                    <SelectField field="Left_Assurance Returnable" selected="True" input="Left_" />
+                    <SelectField field="Left_Assurance Bang For Buck" selected="True" input="Left_" />
+                    <SelectField field="Left_Image Sort Order Type" selected="True" input="Left_" />
+                    <SelectField field="Left_Front Laydown" selected="True" input="Left_" />
+                    <SelectField field="Left_Back Laydown" selected="True" input="Left_" />
+                    <SelectField field="Left_Alt Laydown" selected="True" input="Left_" />
+                    <SelectField field="Left_Close Up" selected="True" input="Left_" />
+                    <SelectField field="Left_Close Up 2" selected="True" input="Left_" />
+                    <SelectField field="Left_Lifestyle" selected="True" input="Left_" />
+                    <SelectField field="Left_Front On Model" selected="True" input="Left_" />
+                    <SelectField field="Left_Back On Model" selected="True" input="Left_" />
+                    <SelectField field="Left_Alt On Model" selected="True" input="Left_" />
+                    <SelectField field="Left_Replenishment Method" selected="True" input="Left_" />
+                    <SelectField field="Left_Use Bins" selected="True" input="Left_" />
+                    <SelectField field="Left_Units Type" selected="True" input="Left_" />
+                    <SelectField field="Left_SO99 Valid" selected="True" input="Left_" />
+                    <SelectField field="Left_Inactive" selected="True" input="Left_" />
+                    <SelectField field="Left_Website Category" selected="True" input="Left_" />
+                    <SelectField field="Left_Item Bin #" selected="True" input="Left_" />
+                    <SelectField field="Left_Report Date" selected="True" input="Left_" />
+                    <SelectField field="Right_Style#" selected="False" rename="Right_Style#" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="34">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="775" y="127" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="UPC Code" selected="True" type="Double" size="8" />
+                <SelectField field="Case Pack" selected="True" type="Double" size="8" />
+                <SelectField field="Purchase Price/FOB" selected="True" type="Double" size="8" />
+                <SelectField field="LDP" selected="True" type="Double" size="8" />
+                <SelectField field="Average of Saved Average Cost" selected="True" type="Double" size="8" />
+                <SelectField field="MSRP" selected="True" type="Double" size="8" />
+                <SelectField field="DTC Site MSRP Price" selected="True" type="Double" size="8" />
+                <SelectField field="DTC Site Sale Price" selected="True" type="Double" size="8" />
+                <SelectField field="DTC Seasonal Sale Price" selected="True" type="Double" size="8" />
+                <SelectField field="AMZ 1P Wholesale Price" selected="True" type="Double" size="8" />
+                <SelectField field="AMZ 1P Dropship Price" selected="True" type="Double" size="8" />
+                <SelectField field="MAP Price" selected="True" type="Double" size="8" />
+                <SelectField field="Wholesale Price" selected="True" type="Double" size="8" />
+                <SelectField field="LWT Dist On Hand Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="LWT Dist Committed Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="LWT Dist Back Ordered Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="LWT Dist Available Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="LWT Dist On Order Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="Quarantine On Hand Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="Quarantine Committed Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="Quarantine Back Ordered Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="Quarantine Available Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="Quarantine On Order" selected="True" type="Double" size="8" />
+                <SelectField field="3PL On Hand Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="3PL Committed Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="3PL Back Ordered Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="3PL Available Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="3PL On Order Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="CD-01 On Hand Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="CD-01 Committed Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="CD-01 Back Ordered Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="CD-01 Available Inventory" selected="True" type="Double" size="8" />
+                <SelectField field="CD-01 On Order" selected="True" type="Double" size="8" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="35">
+          <GuiSettings>
+            <Position x="835" y="126" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Value name="Check Box (135)">False</Value>
+              <Value name="Check Box (136)">False</Value>
+              <Value name="List Box (11)">"Internal ID","Sync to SFCC","Parent","Style#","Color Code","Style+Color","Color Name","Color Map","Size","Big and Tall","Plus size","Child SKU","NS Long SKU","UPC Code","Amazon ASIN #","WALMART ID","ERE Reference Item","Product Title","Item Description","Purchase Description","Case Pack","Purchase Price/FOB","LDP","Average of Saved Average Cost","MSRP","DTC Site MSRP Price","DTC Site Sale Price","DTC Seasonal Sale Price","AMZ 1P Wholesale Price","AMZ 1P Dropship Price","MAP Price","Wholesale Price","LWT Dist On Hand Inventory","LWT Dist Committed Inventory","LWT Dist Back Ordered Inventory","LWT Dist Available Inventory","LWT Dist On Order Inventory","Quarantine On Hand Inventory","Quarantine Committed Inventory","Quarantine Back Ordered Inventory","Quarantine Available Inventory","Quarantine On Order","3PL On Hand Inventory","3PL Committed Inventory","3PL Back Ordered Inventory","3PL Available Inventory","3PL On Order Inventory","CD-01 On Hand Inventory","CD-01 Committed Inventory","CD-01 Back Ordered Inventory","CD-01 Available Inventory","CD-01 On Order","S/O Control","Season Launch","Planning Season","Planning Colorway Status","New Style","New Color","Gender","Age Group","Category","Primary Collection","Secondary Collection","Collections","Long SKU Class","Fabric Detail","Camo Type","DTC Dropship Item","Clearance?","Loss Leader","Overall Status","Sell on DTC","Sell On Amazon","Sell on Amazon 1P Dropship","Sell on Walmart","Sell on Kohls","Sell Wholesale","Badge","Country of Origin","Should be Sold?","HTS Code","Avatax Code","1P Drop Ship Do Not Send Inv","Item Length","Item Width","Item Height","Item Ship Weight","Weight","Weight Units","Track Landed Cost","Item Comments","Material-Google Feed","Pattern-Google Feed","Multipack-Google Feed","Is Bundle-Google Feed","Size Type-Google Feed","Promotion ID-Google Feed","Direct URL","Liability","Liability Notes","Inventory Buffer Override","Amazon 1P Safety Stock","3P Seller Safety Stock","Assurance Amount Sold","Assurance Free Shipping","Assurance Returnable","Assurance Bang For Buck","Image Sort Order Type","Front Laydown","Back Laydown","Alt Laydown","Close Up","Close Up 2","Lifestyle","Front On Model","Back On Model","Alt On Model","Replenishment Method","Use Bins","Units Type","SO99 Valid","Inactive","Website Category","Item Bin #","Report Date"</Value>
+              <Value name="Check Box (84)">False</Value>
+              <Value name="Check Box (117)">True</Value>
+              <Value name="Check Box (15)">True</Value>
+              <Value name="Check Box (109)">False</Value>
+              <Value name="Check Box (122)">False</Value>
+              <Value name="Check Box (53)">False</Value>
+              <Value name="Check Box (58)">False</Value>
+              <Value name="Check Box (70)">False</Value>
+              <Value name="Check Box (77)">False</Value>
+              <Value name="Drop Down (81)">upper</Value>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings Macro="Cleanse.yxmc" />
+        </Node>
+        <Node ToolID="38">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="751" y="187" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File RecordLimit="" FileFormat="23">odbc:DSN=Snowflake_Staging|||"MARKETING"."STAGING"."LWT_MASTER_CATALOG_SNAPSHOT"</File>
+              <FormatSpecificOptions>
+                <PreSQL />
+                <PreSQLOnConfig>True</PreSQLOnConfig>
+                <NoProgress>True</NoProgress>
+                <SessionReadOnly>True</SessionReadOnly>
+                <CacheData>False</CacheData>
+                <TableStyle>Quoted</TableStyle>
+                <ReadUncommitted>False</ReadUncommitted>
+                <PostSQL />
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>SNAPSHOT</AnnotationText>
+              <DefaultAnnotationText>DSN=Snowflake_Staging
+Query="MARKETING"."STAGING"."LWT_M...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Internal ID" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sync to SFCC" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Parent" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Style#" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Color Code" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Style+Color" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Color Name" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Color Map" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Size" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Big and Tall" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Plus size" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Child SKU" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="NS Long SKU" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="UPC Code" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Amazon ASIN #" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="WALMART ID" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="ERE Reference Item" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Product Title" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Description" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Purchase Description" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Case Pack" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Purchase Price/FOB" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LDP" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Average of Saved Average Cost" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="MSRP" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="DTC Site MSRP Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="DTC Site Sale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="DTC Seasonal Sale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="AMZ 1P Wholesale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="AMZ 1P Dropship Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="MAP Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Wholesale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist On Order Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine On Order" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL On Order Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 On Order" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="S/O Control" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Season Launch" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Planning Season" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Planning Colorway Status" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="New Style" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="New Color" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Gender" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Age Group" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Category" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Primary Collection" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Secondary Collection" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Collections" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Long SKU Class" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Fabric Detail" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Camo Type" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="DTC Dropship Item" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Clearance?" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Loss Leader" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Overall Status" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on DTC" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell On Amazon" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on Amazon 1P Dropship" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on Walmart" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on Kohls" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell Wholesale" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Badge" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Country of Origin" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Should be Sold?" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="HTS Code" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Avatax Code" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="1P Drop Ship Do Not Send Inv" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Length" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Width" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Height" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Ship Weight" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Weight" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Weight Units" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Track Landed Cost" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Comments" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Material-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Pattern-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Multipack-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Is Bundle-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Size Type-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Promotion ID-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Direct URL" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Liability" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Liability Notes" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Inventory Buffer Override" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Amazon 1P Safety Stock" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="3P Seller Safety Stock" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Amount Sold" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Free Shipping" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Returnable" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Bang For Buck" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Image Sort Order Type" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Front Laydown" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Back Laydown" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Alt Laydown" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Close Up" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Close Up 2" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Lifestyle" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Front On Model" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Back On Model" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Alt On Model" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Replenishment Method" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Use Bins" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Units Type" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="SO99 Valid" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Inactive" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Website Category" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Bin #" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Report Date" size="19" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="DateTime" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="39">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="931" y="151" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="1">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Directory.Directory">
+            <Position x="79" y="126" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Directory>C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Legendary Master Catalog</Directory>
+              <FileSpec>*.csv</FileSpec>
+              <IncludeSubDirs value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Legendary Master Catalog</AnnotationText>
+              <DefaultAnnotationText>dir C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Legendary Master Catalog\*.csv</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDirectory" />
+        </Node>
+        <Node ToolID="3">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+            <Position x="294" y="127" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>First</Mode>
+              <N>1</N>
+              <GroupFields orderChanged="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>First 1 rows</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+        </Node>
+        <Node ToolID="4">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="186" y="126" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="CreationTime" order="Descending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>CreationTime - Descending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+            <Position x="391" y="151" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Field>FileName</Field>
+              <ErrorHandling>Last</ErrorHandling>
+              <RootName>FileName</RootName>
+              <Delimeters value="." />
+              <NumFields value="2" />
+              <Mode value="Columns" />
+              <Flags value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+        </Node>
+        <Node ToolID="7">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicInput.DynamicInput">
+            <Position x="391" y="103" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <InputConfiguration>
+                <Configuration>
+                  <Passwords />
+                  <File OutputFileName="FileName" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\mlyon\OneDrive - Entertainment Retail Enterprises\Legendary Master Catalog\Template\ScorecardLEGENDARYMASTERCATALOGML.csv</File>
+                  <FormatSpecificOptions>
+                    <CodePage>28591</CodePage>
+                    <Delimeter>,</Delimeter>
+                    <IgnoreErrors>False</IgnoreErrors>
+                    <FieldLen>254</FieldLen>
+                    <AllowShareWrite>False</AllowShareWrite>
+                    <HeaderRow>True</HeaderRow>
+                    <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+                    <ImportLine>1</ImportLine>
+                  </FormatSpecificOptions>
+                </Configuration>
+              </InputConfiguration>
+              <Mode>ReadList</Mode>
+              <ReadList_Field>FullPath</ReadList_Field>
+              <ReadList_Type>Path</ReadList_Type>
+              <ErrorBehaviour>Error</ErrorBehaviour>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicInput" />
+        </Node>
+        <Node ToolID="6">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="487" y="126" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="FileName" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="FileName1" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_FileName" selected="False" input="Left_" />
+                    <SelectField field="Right_FullPath" selected="False" input="Right_" />
+                    <SelectField field="Right_Directory" selected="False" input="Right_" />
+                    <SelectField field="Right_FileName" selected="False" rename="Right_FileName" input="Right_" />
+                    <SelectField field="Right_ShortFileName" selected="False" input="Right_" />
+                    <SelectField field="Right_CreationTime" selected="True" rename="Report Date" input="Right_" />
+                    <SelectField field="Right_LastAccessTime" selected="False" input="Right_" />
+                    <SelectField field="Right_LastWriteTime" selected="False" input="Right_" type="Date" size="10" />
+                    <SelectField field="Right_Size" selected="False" rename="Right_Size" input="Right_" />
+                    <SelectField field="Right_AttributeArchive" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeCompressed" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeEncrypted" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeHidden" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeNormal" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeOffline" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeReadonly" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeReparsePoint" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeSparseFile" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeSystem" selected="False" input="Right_" />
+                    <SelectField field="Right_AttributeTemporary" selected="False" input="Right_" />
+                    <SelectField field="Right_FileName1" selected="False" input="Right_" />
+                    <SelectField field="Right_FileName2" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="2">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="559" y="127" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>[Parent] = "No"</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Parent] = "No"</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="44">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1027" y="187" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Internal ID" action="GroupBy" rename="Internal ID" />
+                <SummarizeField field="Sync to SFCC" action="GroupBy" rename="Sync to SFCC" />
+                <SummarizeField field="Parent" action="GroupBy" rename="Parent" />
+                <SummarizeField field="Style#" action="GroupBy" rename="Style#" />
+                <SummarizeField field="Color Code" action="GroupBy" rename="Color Code" />
+                <SummarizeField field="Style+Color" action="GroupBy" rename="Style+Color" />
+                <SummarizeField field="Color Name" action="GroupBy" rename="Color Name" />
+                <SummarizeField field="Color Map" action="GroupBy" rename="Color Map" />
+                <SummarizeField field="Size" action="GroupBy" rename="Size" />
+                <SummarizeField field="Big and Tall" action="GroupBy" rename="Big and Tall" />
+                <SummarizeField field="Plus size" action="GroupBy" rename="Plus size" />
+                <SummarizeField field="Child SKU" action="GroupBy" rename="Child SKU" />
+                <SummarizeField field="NS Long SKU" action="GroupBy" rename="NS Long SKU" />
+                <SummarizeField field="UPC Code" action="GroupBy" rename="UPC Code" />
+                <SummarizeField field="Amazon ASIN #" action="GroupBy" rename="Amazon ASIN #" />
+                <SummarizeField field="WALMART ID" action="GroupBy" rename="WALMART ID" />
+                <SummarizeField field="ERE Reference Item" action="GroupBy" rename="ERE Reference Item" />
+                <SummarizeField field="Product Title" action="GroupBy" rename="Product Title" />
+                <SummarizeField field="Item Description" action="GroupBy" rename="Item Description" />
+                <SummarizeField field="Purchase Description" action="GroupBy" rename="Purchase Description" />
+                <SummarizeField field="Case Pack" action="GroupBy" rename="Case Pack" />
+                <SummarizeField field="Purchase Price/FOB" action="GroupBy" rename="Purchase Price/FOB" />
+                <SummarizeField field="LDP" action="GroupBy" rename="LDP" />
+                <SummarizeField field="Average of Saved Average Cost" action="GroupBy" rename="Average of Saved Average Cost" />
+                <SummarizeField field="MSRP" action="GroupBy" rename="MSRP" />
+                <SummarizeField field="DTC Site MSRP Price" action="GroupBy" rename="DTC Site MSRP Price" />
+                <SummarizeField field="DTC Site Sale Price" action="GroupBy" rename="DTC Site Sale Price" />
+                <SummarizeField field="DTC Seasonal Sale Price" action="GroupBy" rename="DTC Seasonal Sale Price" />
+                <SummarizeField field="AMZ 1P Wholesale Price" action="GroupBy" rename="AMZ 1P Wholesale Price" />
+                <SummarizeField field="AMZ 1P Dropship Price" action="GroupBy" rename="AMZ 1P Dropship Price" />
+                <SummarizeField field="MAP Price" action="GroupBy" rename="MAP Price" />
+                <SummarizeField field="Wholesale Price" action="GroupBy" rename="Wholesale Price" />
+                <SummarizeField field="LWT Dist On Hand Inventory" action="GroupBy" rename="LWT Dist On Hand Inventory" />
+                <SummarizeField field="LWT Dist Committed Inventory" action="GroupBy" rename="LWT Dist Committed Inventory" />
+                <SummarizeField field="LWT Dist Back Ordered Inventory" action="GroupBy" rename="LWT Dist Back Ordered Inventory" />
+                <SummarizeField field="LWT Dist Available Inventory" action="GroupBy" rename="LWT Dist Available Inventory" />
+                <SummarizeField field="LWT Dist On Order Inventory" action="GroupBy" rename="LWT Dist On Order Inventory" />
+                <SummarizeField field="Quarantine On Hand Inventory" action="GroupBy" rename="Quarantine On Hand Inventory" />
+                <SummarizeField field="Quarantine Committed Inventory" action="GroupBy" rename="Quarantine Committed Inventory" />
+                <SummarizeField field="Quarantine Back Ordered Inventory" action="GroupBy" rename="Quarantine Back Ordered Inventory" />
+                <SummarizeField field="Quarantine Available Inventory" action="GroupBy" rename="Quarantine Available Inventory" />
+                <SummarizeField field="Quarantine On Order" action="GroupBy" rename="Quarantine On Order" />
+                <SummarizeField field="3PL On Hand Inventory" action="GroupBy" rename="3PL On Hand Inventory" />
+                <SummarizeField field="3PL Committed Inventory" action="GroupBy" rename="3PL Committed Inventory" />
+                <SummarizeField field="3PL Back Ordered Inventory" action="GroupBy" rename="3PL Back Ordered Inventory" />
+                <SummarizeField field="3PL Available Inventory" action="GroupBy" rename="3PL Available Inventory" />
+                <SummarizeField field="3PL On Order Inventory" action="GroupBy" rename="3PL On Order Inventory" />
+                <SummarizeField field="CD-01 On Hand Inventory" action="GroupBy" rename="CD-01 On Hand Inventory" />
+                <SummarizeField field="CD-01 Committed Inventory" action="GroupBy" rename="CD-01 Committed Inventory" />
+                <SummarizeField field="CD-01 Back Ordered Inventory" action="GroupBy" rename="CD-01 Back Ordered Inventory" />
+                <SummarizeField field="CD-01 Available Inventory" action="GroupBy" rename="CD-01 Available Inventory" />
+                <SummarizeField field="CD-01 On Order" action="GroupBy" rename="CD-01 On Order" />
+                <SummarizeField field="S/O Control" action="GroupBy" rename="S/O Control" />
+                <SummarizeField field="Season Launch" action="GroupBy" rename="Season Launch" />
+                <SummarizeField field="Planning Season" action="GroupBy" rename="Planning Season" />
+                <SummarizeField field="Planning Colorway Status" action="GroupBy" rename="Planning Colorway Status" />
+                <SummarizeField field="New Style" action="GroupBy" rename="New Style" />
+                <SummarizeField field="New Color" action="GroupBy" rename="New Color" />
+                <SummarizeField field="Gender" action="GroupBy" rename="Gender" />
+                <SummarizeField field="Age Group" action="GroupBy" rename="Age Group" />
+                <SummarizeField field="Category" action="GroupBy" rename="Category" />
+                <SummarizeField field="Primary Collection" action="GroupBy" rename="Primary Collection" />
+                <SummarizeField field="Secondary Collection" action="GroupBy" rename="Secondary Collection" />
+                <SummarizeField field="Collections" action="GroupBy" rename="Collections" />
+                <SummarizeField field="Long SKU Class" action="GroupBy" rename="Long SKU Class" />
+                <SummarizeField field="Fabric Detail" action="GroupBy" rename="Fabric Detail" />
+                <SummarizeField field="Camo Type" action="GroupBy" rename="Camo Type" />
+                <SummarizeField field="DTC Dropship Item" action="GroupBy" rename="DTC Dropship Item" />
+                <SummarizeField field="Clearance?" action="GroupBy" rename="Clearance?" />
+                <SummarizeField field="Loss Leader" action="GroupBy" rename="Loss Leader" />
+                <SummarizeField field="Overall Status" action="GroupBy" rename="Overall Status" />
+                <SummarizeField field="Sell on DTC" action="GroupBy" rename="Sell on DTC" />
+                <SummarizeField field="Sell On Amazon" action="GroupBy" rename="Sell On Amazon" />
+                <SummarizeField field="Sell on Amazon 1P Dropship" action="GroupBy" rename="Sell on Amazon 1P Dropship" />
+                <SummarizeField field="Sell on Walmart" action="GroupBy" rename="Sell on Walmart" />
+                <SummarizeField field="Sell on Kohls" action="GroupBy" rename="Sell on Kohls" />
+                <SummarizeField field="Sell Wholesale" action="GroupBy" rename="Sell Wholesale" />
+                <SummarizeField field="Badge" action="GroupBy" rename="Badge" />
+                <SummarizeField field="Country of Origin" action="GroupBy" rename="Country of Origin" />
+                <SummarizeField field="Should be Sold?" action="GroupBy" rename="Should be Sold?" />
+                <SummarizeField field="HTS Code" action="GroupBy" rename="HTS Code" />
+                <SummarizeField field="Avatax Code" action="GroupBy" rename="Avatax Code" />
+                <SummarizeField field="1P Drop Ship Do Not Send Inv" action="GroupBy" rename="1P Drop Ship Do Not Send Inv" />
+                <SummarizeField field="Item Length" action="GroupBy" rename="Item Length" />
+                <SummarizeField field="Item Width" action="GroupBy" rename="Item Width" />
+                <SummarizeField field="Item Height" action="GroupBy" rename="Item Height" />
+                <SummarizeField field="Item Ship Weight" action="GroupBy" rename="Item Ship Weight" />
+                <SummarizeField field="Weight" action="GroupBy" rename="Weight" />
+                <SummarizeField field="Weight Units" action="GroupBy" rename="Weight Units" />
+                <SummarizeField field="Track Landed Cost" action="GroupBy" rename="Track Landed Cost" />
+                <SummarizeField field="Item Comments" action="GroupBy" rename="Item Comments" />
+                <SummarizeField field="Material-Google Feed" action="GroupBy" rename="Material-Google Feed" />
+                <SummarizeField field="Pattern-Google Feed" action="GroupBy" rename="Pattern-Google Feed" />
+                <SummarizeField field="Multipack-Google Feed" action="GroupBy" rename="Multipack-Google Feed" />
+                <SummarizeField field="Is Bundle-Google Feed" action="GroupBy" rename="Is Bundle-Google Feed" />
+                <SummarizeField field="Size Type-Google Feed" action="GroupBy" rename="Size Type-Google Feed" />
+                <SummarizeField field="Promotion ID-Google Feed" action="GroupBy" rename="Promotion ID-Google Feed" />
+                <SummarizeField field="Direct URL" action="GroupBy" rename="Direct URL" />
+                <SummarizeField field="Liability" action="GroupBy" rename="Liability" />
+                <SummarizeField field="Liability Notes" action="GroupBy" rename="Liability Notes" />
+                <SummarizeField field="Inventory Buffer Override" action="GroupBy" rename="Inventory Buffer Override" />
+                <SummarizeField field="Amazon 1P Safety Stock" action="GroupBy" rename="Amazon 1P Safety Stock" />
+                <SummarizeField field="3P Seller Safety Stock" action="GroupBy" rename="3P Seller Safety Stock" />
+                <SummarizeField field="Assurance Amount Sold" action="GroupBy" rename="Assurance Amount Sold" />
+                <SummarizeField field="Assurance Free Shipping" action="GroupBy" rename="Assurance Free Shipping" />
+                <SummarizeField field="Assurance Returnable" action="GroupBy" rename="Assurance Returnable" />
+                <SummarizeField field="Assurance Bang For Buck" action="GroupBy" rename="Assurance Bang For Buck" />
+                <SummarizeField field="Image Sort Order Type" action="GroupBy" rename="Image Sort Order Type" />
+                <SummarizeField field="Front Laydown" action="GroupBy" rename="Front Laydown" />
+                <SummarizeField field="Back Laydown" action="GroupBy" rename="Back Laydown" />
+                <SummarizeField field="Alt Laydown" action="GroupBy" rename="Alt Laydown" />
+                <SummarizeField field="Close Up" action="GroupBy" rename="Close Up" />
+                <SummarizeField field="Close Up 2" action="GroupBy" rename="Close Up 2" />
+                <SummarizeField field="Lifestyle" action="GroupBy" rename="Lifestyle" />
+                <SummarizeField field="Front On Model" action="GroupBy" rename="Front On Model" />
+                <SummarizeField field="Back On Model" action="GroupBy" rename="Back On Model" />
+                <SummarizeField field="Alt On Model" action="GroupBy" rename="Alt On Model" />
+                <SummarizeField field="Replenishment Method" action="GroupBy" rename="Replenishment Method" />
+                <SummarizeField field="Use Bins" action="GroupBy" rename="Use Bins" />
+                <SummarizeField field="Units Type" action="GroupBy" rename="Units Type" />
+                <SummarizeField field="SO99 Valid" action="GroupBy" rename="SO99 Valid" />
+                <SummarizeField field="Inactive" action="GroupBy" rename="Inactive" />
+                <SummarizeField field="Website Category" action="GroupBy" rename="Website Category" />
+                <SummarizeField field="Item Bin #" action="GroupBy" rename="Item Bin #" />
+                <SummarizeField field="Report Date" action="GroupBy" rename="Report Date" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+    <Node ToolID="58">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="54" y="294" width="853" height="237" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Power Bi Output</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Power Bi Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="49">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="343" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Report Date" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="50">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="415" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Report Date" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Report Date" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Right_Report Date" selected="False" rename="Right_Report Date" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="51">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="823" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\mlyon\AppData\Local\Temp\Alteryx\Engine_20828_f693595929154cde9f585d8244d31587_\Engine_20828_831bd933911046d28f74f2f6695b1742~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="52">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="487" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Sync to SFCC" selected="False" />
+                <SelectField field="Parent" selected="False" />
+                <SelectField field="NS Long SKU" selected="False" />
+                <SelectField field="ERE Reference Item" selected="False" />
+                <SelectField field="Item Description" selected="False" />
+                <SelectField field="Purchase Description" selected="False" />
+                <SelectField field="Average of Saved Average Cost" selected="True" rename="Saved Average Cost" />
+                <SelectField field="Multipack-Google Feed" selected="False" />
+                <SelectField field="Size Type-Google Feed" selected="False" />
+                <SelectField field="Promotion ID-Google Feed" selected="False" />
+                <SelectField field="Direct URL" selected="False" />
+                <SelectField field="Liability" selected="False" />
+                <SelectField field="Liability Notes" selected="False" />
+                <SelectField field="Image Sort Order Type" selected="False" />
+                <SelectField field="Front Laydown" selected="False" />
+                <SelectField field="Back Laydown" selected="False" />
+                <SelectField field="Alt Laydown" selected="False" />
+                <SelectField field="Close Up" selected="False" />
+                <SelectField field="Close Up 2" selected="False" />
+                <SelectField field="Lifestyle" selected="False" />
+                <SelectField field="Front On Model" selected="False" />
+                <SelectField field="Back On Model" selected="False" />
+                <SelectField field="Alt On Model" selected="False" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="55">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="559" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="if [LWT Dist Available Inventory]&gt;0 and [LWT Dist On Order Inventory]&gt;0 then [LDP]&#xA;elseif [LWT Dist Available Inventory]&gt;0 and [LWT Dist On Order Inventory]=0 then [Saved Average Cost]&#xA;elseif [LWT Dist Available Inventory]=0 and [LWT Dist On Order Inventory]=0 then [Saved Average Cost]&#xA;else [LDP] endif" field="SAC-LDP Selector" size="8" type="Double" enabled="true" />
+                <FormulaField expression="&quot;Legendary&quot;" field="Channel" size="64" type="String" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>SAC-LDP Selector = if [LWT Dist Available Inventory]&gt;0 and [LWT Dist On Order In...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="56">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="631" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Internal ID" selected="True" />
+                <SelectField field="Style#" selected="True" />
+                <SelectField field="Color Code" selected="True" />
+                <SelectField field="Style+Color" selected="True" />
+                <SelectField field="Color Name" selected="True" />
+                <SelectField field="Color Map" selected="True" />
+                <SelectField field="Size" selected="True" />
+                <SelectField field="Big and Tall" selected="True" />
+                <SelectField field="Plus size" selected="True" />
+                <SelectField field="Child SKU" selected="True" />
+                <SelectField field="UPC Code" selected="True" />
+                <SelectField field="Amazon ASIN #" selected="True" />
+                <SelectField field="WALMART ID" selected="True" />
+                <SelectField field="Product Title" selected="True" />
+                <SelectField field="Case Pack" selected="True" />
+                <SelectField field="Purchase Price/FOB" selected="True" />
+                <SelectField field="LDP" selected="True" />
+                <SelectField field="Saved Average Cost" selected="True" />
+                <SelectField field="SAC-LDP Selector" selected="True" />
+                <SelectField field="MSRP" selected="True" />
+                <SelectField field="DTC Site MSRP Price" selected="True" />
+                <SelectField field="DTC Site Sale Price" selected="True" />
+                <SelectField field="DTC Seasonal Sale Price" selected="True" />
+                <SelectField field="AMZ 1P Wholesale Price" selected="True" />
+                <SelectField field="AMZ 1P Dropship Price" selected="True" />
+                <SelectField field="MAP Price" selected="True" />
+                <SelectField field="Wholesale Price" selected="True" />
+                <SelectField field="LWT Dist On Hand Inventory" selected="True" />
+                <SelectField field="LWT Dist Committed Inventory" selected="True" />
+                <SelectField field="LWT Dist Back Ordered Inventory" selected="True" />
+                <SelectField field="LWT Dist Available Inventory" selected="True" />
+                <SelectField field="LWT Dist On Order Inventory" selected="True" />
+                <SelectField field="Quarantine On Hand Inventory" selected="True" />
+                <SelectField field="Quarantine Committed Inventory" selected="True" />
+                <SelectField field="Quarantine Back Ordered Inventory" selected="True" />
+                <SelectField field="Quarantine Available Inventory" selected="True" />
+                <SelectField field="Quarantine On Order" selected="True" />
+                <SelectField field="3PL On Hand Inventory" selected="True" />
+                <SelectField field="3PL Committed Inventory" selected="True" />
+                <SelectField field="3PL Back Ordered Inventory" selected="True" />
+                <SelectField field="3PL Available Inventory" selected="True" />
+                <SelectField field="3PL On Order Inventory" selected="True" />
+                <SelectField field="CD-01 On Hand Inventory" selected="True" />
+                <SelectField field="CD-01 Committed Inventory" selected="True" />
+                <SelectField field="CD-01 Back Ordered Inventory" selected="True" />
+                <SelectField field="CD-01 Available Inventory" selected="True" />
+                <SelectField field="CD-01 On Order" selected="True" />
+                <SelectField field="S/O Control" selected="True" />
+                <SelectField field="Season Launch" selected="True" />
+                <SelectField field="Planning Season" selected="True" />
+                <SelectField field="Planning Colorway Status" selected="True" />
+                <SelectField field="New Style" selected="True" />
+                <SelectField field="New Color" selected="True" />
+                <SelectField field="Gender" selected="True" />
+                <SelectField field="Age Group" selected="True" />
+                <SelectField field="Category" selected="True" />
+                <SelectField field="Primary Collection" selected="True" />
+                <SelectField field="Secondary Collection" selected="True" />
+                <SelectField field="Collections" selected="True" />
+                <SelectField field="Long SKU Class" selected="True" />
+                <SelectField field="Fabric Detail" selected="True" />
+                <SelectField field="Camo Type" selected="True" />
+                <SelectField field="DTC Dropship Item" selected="True" />
+                <SelectField field="Clearance?" selected="True" />
+                <SelectField field="Loss Leader" selected="True" />
+                <SelectField field="Overall Status" selected="True" />
+                <SelectField field="Sell on DTC" selected="True" />
+                <SelectField field="Sell On Amazon" selected="True" />
+                <SelectField field="Sell on Amazon 1P Dropship" selected="True" />
+                <SelectField field="Sell on Walmart" selected="True" />
+                <SelectField field="Sell on Kohls" selected="True" />
+                <SelectField field="Sell Wholesale" selected="True" />
+                <SelectField field="Badge" selected="True" />
+                <SelectField field="Country of Origin" selected="True" />
+                <SelectField field="Should be Sold?" selected="True" />
+                <SelectField field="HTS Code" selected="True" />
+                <SelectField field="Avatax Code" selected="True" />
+                <SelectField field="1P Drop Ship Do Not Send Inv" selected="True" />
+                <SelectField field="Item Length" selected="True" />
+                <SelectField field="Item Width" selected="True" />
+                <SelectField field="Item Height" selected="True" />
+                <SelectField field="Item Ship Weight" selected="True" />
+                <SelectField field="Weight" selected="True" />
+                <SelectField field="Weight Units" selected="True" />
+                <SelectField field="Track Landed Cost" selected="True" />
+                <SelectField field="Item Comments" selected="True" />
+                <SelectField field="Material-Google Feed" selected="True" />
+                <SelectField field="Pattern-Google Feed" selected="True" />
+                <SelectField field="Is Bundle-Google Feed" selected="True" />
+                <SelectField field="Inventory Buffer Override" selected="True" />
+                <SelectField field="Amazon 1P Safety Stock" selected="True" />
+                <SelectField field="3P Seller Safety Stock" selected="True" />
+                <SelectField field="Assurance Amount Sold" selected="True" />
+                <SelectField field="Assurance Free Shipping" selected="True" />
+                <SelectField field="Assurance Returnable" selected="True" />
+                <SelectField field="Assurance Bang For Buck" selected="True" />
+                <SelectField field="Replenishment Method" selected="True" />
+                <SelectField field="Use Bins" selected="True" />
+                <SelectField field="Units Type" selected="True" />
+                <SelectField field="SO99 Valid" selected="True" />
+                <SelectField field="Inactive" selected="True" />
+                <SelectField field="Website Category" selected="True" />
+                <SelectField field="Item Bin #" selected="True" />
+                <SelectField field="Report Date" selected="True" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="47">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="163" y="343" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="Report Date" order="Descending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Report Date - Descending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="45">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="79" y="343" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File RecordLimit="" FileFormat="23">odbc:DSN=Snowflake_Staging|||"MARKETING"."STAGING"."LWT_MASTER_CATALOG_SNAPSHOT"</File>
+              <FormatSpecificOptions>
+                <PreSQL />
+                <PreSQLOnConfig>True</PreSQLOnConfig>
+                <NoProgress>True</NoProgress>
+                <SessionReadOnly>True</SessionReadOnly>
+                <CacheData>False</CacheData>
+                <TableStyle>Quoted</TableStyle>
+                <ReadUncommitted>False</ReadUncommitted>
+                <PostSQL />
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>SNAPSHOT</AnnotationText>
+              <DefaultAnnotationText>DSN=Snowflake_Staging
+Query="MARKETING"."STAGING"."LWT_M...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Internal ID" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sync to SFCC" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Parent" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Style#" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Color Code" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Style+Color" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Color Name" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Color Map" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Size" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Big and Tall" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Plus size" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Child SKU" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="NS Long SKU" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="UPC Code" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Amazon ASIN #" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="WALMART ID" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="ERE Reference Item" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Product Title" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Description" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Purchase Description" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Case Pack" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Purchase Price/FOB" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LDP" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Average of Saved Average Cost" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="MSRP" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="DTC Site MSRP Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="DTC Site Sale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="DTC Seasonal Sale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="AMZ 1P Wholesale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="AMZ 1P Dropship Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="MAP Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Wholesale Price" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="LWT Dist On Order Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="Quarantine On Order" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="3PL On Order Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 On Hand Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 Committed Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 Back Ordered Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 Available Inventory" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="CD-01 On Order" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="Double" />
+                <Field name="S/O Control" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Season Launch" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Planning Season" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Planning Colorway Status" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="New Style" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="New Color" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Gender" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Age Group" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Category" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Primary Collection" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Secondary Collection" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Collections" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Long SKU Class" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Fabric Detail" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Camo Type" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="DTC Dropship Item" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Clearance?" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Loss Leader" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Overall Status" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on DTC" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell On Amazon" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on Amazon 1P Dropship" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on Walmart" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell on Kohls" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Sell Wholesale" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Badge" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Country of Origin" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Should be Sold?" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="HTS Code" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Avatax Code" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="1P Drop Ship Do Not Send Inv" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Length" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Width" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Height" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Ship Weight" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Weight" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Weight Units" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Track Landed Cost" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Comments" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Material-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Pattern-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Multipack-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Is Bundle-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Size Type-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Promotion ID-Google Feed" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Direct URL" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Liability" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Liability Notes" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Inventory Buffer Override" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Amazon 1P Safety Stock" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="3P Seller Safety Stock" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Amount Sold" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Free Shipping" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Returnable" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Assurance Bang For Buck" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Image Sort Order Type" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Front Laydown" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Back Laydown" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Alt Laydown" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Close Up" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Close Up 2" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Lifestyle" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Front On Model" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Back On Model" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Alt On Model" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Replenishment Method" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Use Bins" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Units Type" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="SO99 Valid" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Inactive" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Website Category" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Item Bin #" size="254" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="V_WString" />
+                <Field name="Report Date" size="19" source="File: odbc:DSN=Snowflake_Staging|||&quot;MARKETING&quot;.&quot;STAGING&quot;.&quot;LWT_MASTER_CATALOG_SNAPSHOT&quot;" type="DateTime" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="46">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+            <Position x="259" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>First</Mode>
+              <N>1</N>
+              <GroupFields orderChanged="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>First 1 rows</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+    <Node ToolID="59">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="1145" y="329" width="155" height="195" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Output</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="57">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="1170" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="65">snowbl:DSN=Snowflake_Prod;Staging=local;Method=user|||All_Profit_Model</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <IgnoreDropTableSQLErrors>False</IgnoreDropTableSQLErrors>
+                <PostSQL />
+                <ChunkSize>64</ChunkSize>
+                <TableStyle>Quoted</TableStyle>
+                <PreSQL />
+                <CompressionType>GZip</CompressionType>
+                <NumThreads>4</NumThreads>
+                <OutputOption>Overwrite</OutputOption>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>DSN=Snowflake_Prod
+Query=All_Profit_Model</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+    <Node ToolID="41">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="1349" y="113" width="156" height="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>SNAPSHOT</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>SNAPSHOT</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="36">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="1374" y="162" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="65">snowbl:DSN=Snowflake_Staging;Staging=local;Method=user|||LWT_MASTER_CATALOG_SNAPSHOT</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <IgnoreDropTableSQLErrors>False</IgnoreDropTableSQLErrors>
+                <PostSQL />
+                <ChunkSize>64</ChunkSize>
+                <TableStyle>Quoted</TableStyle>
+                <PreSQL />
+                <CompressionType>GZip</CompressionType>
+                <NumThreads>4</NumThreads>
+                <OutputOption>Overwrite</OutputOption>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>DSN=Snowflake_Staging
+Query=LWT_MASTER_CATALOG_SNAPSHOT</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="40" Connection="Log" />
+      <Destination ToolID="41" Connection="Control" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="31" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="True" />
+      <Destination ToolID="31" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="31" Connection="Join" />
+      <Destination ToolID="34" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="34" Connection="Output" />
+      <Destination ToolID="35" Connection="Input2" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="35" Connection="Output26" />
+      <Destination ToolID="39" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="39" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="39" Connection="Output" />
+      <Destination ToolID="44" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="6" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="6" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Join" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="False" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="44" Connection="Output" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="58" Connection="Log" />
+      <Destination ToolID="59" Connection="Control" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="49" Connection="Output" />
+      <Destination ToolID="50" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Output" />
+      <Destination ToolID="50" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="50" Connection="Join" />
+      <Destination ToolID="52" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="52" Connection="Output" />
+      <Destination ToolID="55" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="Output" />
+      <Destination ToolID="56" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="56" Connection="Output" />
+      <Destination ToolID="51" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="56" Connection="Output" />
+      <Destination ToolID="57" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Output" />
+      <Destination ToolID="46" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="45" Connection="Output" />
+      <Destination ToolID="47" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="46" Connection="Output" />
+      <Destination ToolID="49" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="41" Connection="Log" />
+      <Destination ToolID="58" Connection="Control" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="-1" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>LWT Profit Model</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="36c15086-54ee-4679-9e3c-deea6ec8ecdc" />
+      <Telemetry>
+        <PreviousWorkflowId value="c9361c70-d3f1-4939-8eba-a7aa9be891e7" />
+        <OriginWorkflowId value="c9361c70-d3f1-4939-8eba-a7aa9be891e7" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

@@ -1,0 +1,19 @@
+# Alteryx backups and temp files
+*.bak
+*.yxmd.bak
+*.yxmc.bak
+*.yxwz.bak
+*.tmp
+~$*
+
+# Alteryx data / cache files (never commit raw data)
+*.yxdb
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store

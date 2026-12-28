@@ -1,0 +1,5 @@
+﻿*.yxmd text diff=xml
+*.yxmc text diff=xml
+*.yxwz text diff=xml
+*.yxwg text diff=xml
+*.ps1 text eol=crlf
